@@ -1,0 +1,35 @@
+{
+  "profile": "tabular-data-package",
+  "name": "fortified-roof-statutes-2027",
+  "title": "U.S. Roof Mitigation Grants & FORTIFIED Insurance Statutes (2027)",
+  "description": "2027 state roof grant opening windows (OKReady, Strengthen Alabama Homes, My Safe Florida Home, Louisiana Fortify) and 8 statutory wind-mitigation insurance discount laws.",
+  "homepage": "https://roofgrantmap.com/",
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "contributors": [
+    {
+      "title": "VCM Research Desk (RoofGrantMap.com)",
+      "role": "publisher",
+      "path": "https://roofgrantmap.com/"
+    }
+  ],
+  "resources": [
+    {
+      "name": "roof_grants_2027",
+      "path": "roof_grants_2027.csv",
+      "format": "csv",
+      "mediatype": "text/csv"
+    },
+    {
+      "name": "fortified_roof_grants_and_statutes_2027",
+      "path": "fortified_roof_grants_and_statutes_2027.json",
+      "format": "json",
+      "mediatype": "application/json"
+    }
+  ]
+}

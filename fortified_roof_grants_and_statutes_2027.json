@@ -1,0 +1,212 @@
+{
+  "source": "https://roofgrantmap.com/",
+  "verified_date": "2026-12-27",
+  "state_grants": [
+    {
+      "state_code": "FL",
+      "state_name": "Florida",
+      "program_name": "My Safe Florida Home (MSFH)",
+      "administering_agency": "Florida Department of Financial Services (DFS)",
+      "max_grant_cap_usd": 10000,
+      "match_structure": "2:1 state-to-homeowner match up to $10,000 for moderate-income applicants; 100% grant (no match) up to $10,000 for low-income applicants (<=80% county median income).",
+      "status_late_2026_early_2027": "ACTIVE_ROLLING_PRIORITY_QUEUE",
+      "window_and_funding_details": "New online portal reopened Dec 4, 2026 with >$405M in carried-forward/reappropriated funds; prioritizing ~45,000 previously inspected waitlist applicants and statutory income/age (60+) priority tiers into 2027.",
+      "official_url": "https://mysafeflhome.com/"
+    },
+    {
+      "state_code": "AL",
+      "state_name": "Alabama",
+      "program_name": "Strengthen Alabama Homes (SAH)",
+      "administering_agency": "Alabama Department of Insurance (ALDOI)",
+      "max_grant_cap_usd": 10000,
+      "match_structure": "100% of IBHS FORTIFIED Roof mitigation cost up to $10,000 (no income cap; no match required; homeowner pays evaluator fee and any overage above $10,000).",
+      "status_late_2026_early_2027": "ACTIVE_QUARTERLY_WINDOWS",
+      "window_and_funding_details": "Rolling first-come, first-served quarterly portal openings at 9:00 AM CT: Mobile County (Jan 5, Apr 6, Jul 6, 2027) and Baldwin County (Jan 7, Apr 8, Jul 8, 2027); also expanded to Jefferson, Tuscaloosa, and Escambia counties in late 2025/2026 rounds.",
+      "official_url": "https://www.strengthenalabamahomes.com/"
+    },
+    {
+      "state_code": "LA",
+      "state_name": "Louisiana",
+      "program_name": "Louisiana Fortify Homes Program (LFHP) + FORTIFIED Roof Tax Credit",
+      "administering_agency": "Louisiana Department of Insurance (LDI) / Louisiana Dept. of Revenue (LDR for Tax Credit)",
+      "max_grant_cap_usd": 10000,
+      "match_structure": "Direct grant up to $10,000 for IBHS FORTIFIED Roof retrofit (homeowner covers overages & evaluator fees). Separate state income tax credit up to $10,000 via LDR LaTAP for qualifying self-funded/non-grant FORTIFIED roofs.",
+      "status_late_2026_early_2027": "ACTIVE_LOTTERY_AND_TAX_CREDIT_WINDOW",
+      "window_and_funding_details": "Permanent recurring funding stream (~$5M/yr from surplus lines insurance tax under Act 79) funds periodic LDI lottery rounds in 2027. For 2026-certified roofs, the separate LDR FORTIFIED Roof Tax Credit filing window runs Jan 1\u2013Jun 30, 2027.",
+      "official_url": "https://www.ldi.la.gov/fortifyhomes",
+      "secondary_url": "https://fortifyhomes.la.gov/"
+    },
+    {
+      "state_code": "SC",
+      "state_name": "South Carolina",
+      "program_name": "SC Safe Home",
+      "administering_agency": "South Carolina Department of Insurance (SCDOI)",
+      "max_grant_cap_usd": 7500,
+      "match_structure": "Non-matching grants up to $7,500 for low-income coastal homeowners (<=80% county median income); dollar-for-dollar matching grants (up to $6,000\u2013$7,500 tiers) for higher-income coastal homeowners.",
+      "status_late_2026_early_2027": "ACTIVE_PERIODIC_MINI_ROUNDS",
+      "window_and_funding_details": "SCDOI opens periodic coastal application rounds throughout the year until allocated funding depletes; homeowners register on the portal for 2027 round alerts.",
+      "official_url": "https://www.doi.sc.gov/747/SC-Safe-Home",
+      "portal_url": "https://online.scsafehome.sc.gov/"
+    },
+    {
+      "state_code": "NC",
+      "state_name": "North Carolina",
+      "program_name": "Strengthen Your Roof / Strengthen Your Coastal Roof (NCIUA)",
+      "administering_agency": "North Carolina Insurance Underwriting Association (NCIUA / Coastal Property Insurance Pool)",
+      "max_grant_cap_usd": 10000,
+      "match_structure": "Up to $10,000 for eligible NCIUA policyholders in Outer Banks & Barrier Islands (Territories 110 & 120) under Strengthen Your Roof; up to $6,000 in other coastal territories east of the Intracoastal Waterway under Strengthen Your Coastal Roof.",
+      "status_late_2026_early_2027": "ACTIVE_POLICYHOLDER_ROUNDS",
+      "window_and_funding_details": "Active for eligible NCIUA policyholders across designated coastal territories; applicants verify policy number and ZIP directly on the NCIUA portal during open funding allocations.",
+      "official_url": "https://www.strengthenyourroof.com/Home/Policyholders",
+      "secondary_url": "https://nciuastrongerroof.com/"
+    },
+    {
+      "state_code": "OK",
+      "state_name": "Oklahoma",
+      "program_name": "Strengthen Oklahoma Homes (SOH / OKReady)",
+      "administering_agency": "Oklahoma Insurance Department (OID)",
+      "max_grant_cap_usd": 10000,
+      "match_structure": "Covers up to $10,000 directly paid to SOH-approved IBHS FORTIFIED contractor for FORTIFIED Home \u2013 Roof High Wind + Hail Supplement standard. Homeowner pays evaluator fee, any overage, and insurance deductibles.",
+      "status_late_2026_early_2027": "OPENING_JAN_11_2027_STATEWIDE",
+      "window_and_funding_details": "VERIFIED DIRECTLY ON oid.ok.gov/OKReady/: Q1 2027 launch scheduled for January 11, 2027 at 12:00 PM (noon) CT, open statewide to all 77 Oklahoma counties / all ZIP codes on a first-come, first-served basis.",
+      "official_url": "https://www.oid.ok.gov/OKReady/"
+    },
+    {
+      "state_code": "MN",
+      "state_name": "Minnesota",
+      "program_name": "Strengthen Minnesota Homes",
+      "administering_agency": "Minnesota Department of Commerce (Minn. Stat. \u00a7 65A.299)",
+      "max_grant_cap_usd": 10000,
+      "match_structure": "Structured up to $10,000 (initial framework discussions up to $10k\u2013$15k) for IBHS FORTIFIED Roof upgrades; currently operating through Weatherization Assistance Program (WAP) pilot.",
+      "status_late_2026_early_2027": "LIMITED_PILOT_NOT_PUBLIC_YET",
+      "window_and_funding_details": "Limited pilot in collaboration with WAP to test FORTIFIED Roof workflows; general public application portal is NOT open yet (broader public rollout contingent on pilot completion and 2027 appropriations).",
+      "official_url": "https://mn.gov/commerce/energy/consumer/energy-programs/strengthen-mn-homes.jsp"
+    },
+    {
+      "state_code": "MS",
+      "state_name": "Mississippi",
+      "program_name": "Strengthen Mississippi Homes (SMH)",
+      "administering_agency": "Mississippi Insurance Department (MID) \u2014 Strengthen Mississippi Homes Act (SB 2409)",
+      "max_grant_cap_usd": 10000,
+      "match_structure": "Up to $10,000 per recipient toward an IBHS FORTIFIED Roof upgrade.",
+      "status_late_2026_early_2027": "PHASED_LOTTERY_WIND_POOL_FIRST",
+      "window_and_funding_details": "2026 lottery rounds prioritized coastal Mississippi Windstorm Underwriting Association (MWUA) policyholders meeting 3-year consecutive coverage rules; broader non-wind-pool statewide expansion targeted as additional 2027 funding rolls out.",
+      "official_url": "https://www.mid.ms.gov/"
+    },
+    {
+      "state_code": "ME",
+      "state_name": "Maine",
+      "program_name": "Fortify Maine Homes Program",
+      "administering_agency": "Maine Bureau of Insurance (Dept. of Professional and Financial Regulation; tracked alongside MaineHousing)",
+      "max_grant_cap_usd": 15000,
+      "match_structure": "Standard grant up to $10,000 per home; Enhanced grant up to $15,000 per home for income-eligible homeowners enrolled in SNAP or MaineCare. Paid directly to roofer after completion & inspection.",
+      "status_late_2026_early_2027": "CLOSED_UNTIL_2027_CONSTRUCTION_SEASON",
+      "window_and_funding_details": "VERIFIED DIRECTLY ON maine.gov/pfr/insurance/fortify-maine: Officially closed to applications following 2026 administrative delays; Bureau of Insurance states it anticipates remaining closed until the 2027 construction season.",
+      "official_url": "https://www.maine.gov/pfr/insurance/fortify-maine"
+    }
+  ],
+  "wind_mitigation_statutes": [
+    {
+      "state_code": "FL",
+      "state_name": "Florida",
+      "mandate_level": "MANDATORY_TO_OFFER",
+      "statute_citations": [
+        "Fla. Stat. \u00a7 627.0629 (Residential property insurance rate filings; windstorm mitigation discounts/credits)",
+        "Fla. Stat. \u00a7 627.711 (Notice of premium discounts; Uniform Mitigation Verification Inspection Form OIR-B1-1802)",
+        "Fla. Admin. Code R. 69O-170.017"
+      ],
+      "typical_discount_range": "Varies by carrier & feature stack; combined windstorm mitigation credits can reach 45%\u201388% of the wind-only premium portion (no flat statutory statewide %; actuarially filed per insurer).",
+      "applies_to": "Windstorm portion of residential property insurance (verified via OIR-B1-1802 inspection form).",
+      "official_doi_or_statute_url": "https://www.flsenate.gov/Laws/Statutes/2025/627.0629"
+    },
+    {
+      "state_code": "AL",
+      "state_name": "Alabama",
+      "mandate_level": "MANDATORY_STATEWIDE",
+      "statute_citations": [
+        "Ala. Code \u00a7\u00a7 27-31D-1 through 27-31D-5 (Act 2009-500)",
+        "\u00a7 27-31D-1 (New construction / FORTIFIED for Safer Living)",
+        "\u00a7 27-31D-2 (Retrofits / FORTIFIED Existing Home Roof, Silver, Gold)"
+      ],
+      "typical_discount_range": "FORTIFIED Roof: ~20%\u201335%; FORTIFIED Silver: ~35%\u201345%; FORTIFIED Gold: ~50%\u201360% off the wind portion of the homeowners premium.",
+      "applies_to": "Wind coverage portion of admitted homeowners insurance policies statewide.",
+      "official_doi_or_statute_url": "https://aldoi.gov/"
+    },
+    {
+      "state_code": "LA",
+      "state_name": "Louisiana",
+      "mandate_level": "MANDATORY_STATEWIDE_WITH_BENCHMARKS",
+      "statute_citations": [
+        "La. R.S. \u00a7 22:1483 (Mandatory actuarially justified discounts for State Uniform Construction Code & IBHS FORTIFIED)",
+        "La. Admin. Code tit. 37, Pt XIII, \u00a7 12713",
+        "LDI Regulation 136 (Standardized benchmark tables)"
+      ],
+      "typical_discount_range": "~16% to ~50% off the hurricane/wind portion of the premium depending on risk zone and FORTIFIED tier (Roof, Silver, Gold).",
+      "applies_to": "Hurricane/wind portion of all authorized residential property insurers.",
+      "official_doi_or_statute_url": "https://www.ldi.la.gov/"
+    },
+    {
+      "state_code": "SC",
+      "state_name": "South Carolina",
+      "mandate_level": "MANDATORY_ACTUARIAL_CREDITS",
+      "statute_citations": [
+        "S.C. Code Ann. \u00a7 38-75-485 (SC Hurricane Damage Mitigation Program)",
+        "S.C. Code Ann. \u00a7 38-75-310 et seq. (Coastal property/Wind & Hail provisions)",
+        "SCDOI Bulletin 2007-15 (Implementation of Mitigation Discounts and Credits)"
+      ],
+      "typical_discount_range": "Carrier-filed actuarial credits (commonly ~10%\u201335% off coastal wind/hail premium depending on carrier, hip roof/FORTIFIED features, and opening protection).",
+      "applies_to": "Wind/hail component, primarily concentrated in coastal territories.",
+      "official_doi_or_statute_url": "https://www.doi.sc.gov/747/SC-Safe-Home"
+    },
+    {
+      "state_code": "NC",
+      "state_name": "North Carolina",
+      "mandate_level": "RATE_BUREAU_AND_POOL_SUPPORTED",
+      "statute_citations": [
+        "N.C. Gen. Stat. \u00a7 58-36-45 / NC Rate Bureau filings",
+        "N.C. Gen. Stat. \u00a7 58-45-1 et seq. (Coastal Property Insurance Pool / NCIUA Beach Plan)"
+      ],
+      "typical_discount_range": "Carrier/NCRB & NCIUA territory-based mitigation credits (typically ~10%\u201330%+ on coastal/beach windstorm premiums for verified FORTIFIED designations).",
+      "applies_to": "Coastal and beach territories (Territories 110, 120, and adjacent coastal tiers).",
+      "official_doi_or_statute_url": "https://www.ncdoi.gov/"
+    },
+    {
+      "state_code": "MS",
+      "state_name": "Mississippi",
+      "mandate_level": "MANDATORY_COASTAL_RETROFIT_AND_NEW_BUILD",
+      "statute_citations": [
+        "Miss. Code Ann. \u00a7\u00a7 83-75-1 through 83-75-7",
+        "\u00a7 83-75-1 (New construction compliance)",
+        "\u00a7 83-75-3 (Retrofitted existing homes in coastal counties: Harrison, Hancock, Jackson, Stone, Pearl River)"
+      ],
+      "typical_discount_range": "Double-digit percentage reductions (commonly ~15%\u201340%+ on wind portion in coastal counties and MWUA wind pool policies, varying by insurer filing & FORTIFIED tier).",
+      "applies_to": "Windstorm portion; statutory existing-home retrofit mandate explicitly covers Harrison, Hancock, Jackson, Stone, and Pearl River counties.",
+      "official_doi_or_statute_url": "https://www.mid.ms.gov/"
+    },
+    {
+      "state_code": "OK",
+      "state_name": "Oklahoma",
+      "mandate_level": "MANDATORY_IF_ACTUARIALLY_JUSTIFIED",
+      "statute_citations": [
+        "36 O.S. \u00a7\u00a7 961\u2013962 (Article 9A-2 Wind Mitigating Construction Discount)",
+        "\u00a7 961 (New construction meeting FORTIFIED / OUBC Appendix Y)",
+        "\u00a7 962 (Retrofitted existing properties meeting IBHS FORTIFIED High Wind & Hail Standards)"
+      ],
+      "typical_discount_range": "~3% to 42% (wide carrier spread depending on insurer filing and whether Wind + Hail Supplement is certified).",
+      "applies_to": "Wind/hail portion of Oklahoma residential homeowners insurance policies statewide.",
+      "official_doi_or_statute_url": "https://www.oid.ok.gov/OKReady/"
+    },
+    {
+      "state_code": "TX",
+      "state_name": "Texas",
+      "mandate_level": "TWIA_COASTAL_CODE_AND_VOLUNTARY_FILINGS",
+      "statute_citations": [
+        "Tex. Ins. Code \u00a7 2210.355 (TWIA rate/premium credits for windstorm-resistant construction)",
+        "28 Tex. Admin. Code \u00a7 5.4700 (Rate reductions for windstorm-resistant construction)"
+      ],
+      "typical_discount_range": "Varies by TWIA WPI-8/WPI-8-E certificate & private carrier filings (impact-resistant Class 4 roof & coastal windstorm code credits commonly ~10%\u201330%+ on windstorm/hail coverage).",
+      "applies_to": "TWIA First-Tier Coastal Counties (mandatory WPI-8 windstorm certification) plus voluntary private-carrier filings statewide.",
+      "official_doi_or_statute_url": "https://www.tdi.texas.gov/"
+    }
+  ]
+}
